@@ -1,0 +1,489 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#172f3d"><title>Северная война • Атлас истории</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f3b;background:#f3efe5;font:16px/1.48 Arial,sans-serif;--ink:#172f3d;--red:#a73827;--gold:#ecca83}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}button:hover{filter:brightness(.93)}button:focus-visible,[tabindex]:focus-visible{outline:3px solid #ec902a;outline-offset:2px}button:disabled{opacity:.35;cursor:default}header{background:var(--ink);color:#fff8e6;border-bottom:3px solid #bd9555}header>div,main{width:min(95%,1440px);margin:auto}header>div,.row,nav,.legend{display:flex;align-items:center;gap:14px}header>div{padding:18px 0}h1,h2,h3{font-family:Georgia,serif;line-height:1.1;margin:0}h1{font-size:clamp(28px,3vw,46px);font-weight:normal}small,.tag{font:bold 12px Arial;letter-spacing:1.6px;text-transform:uppercase}small{color:var(--gold);display:block;margin-bottom:5px}h1 span{color:var(--gold);font-size:.72em;white-space:nowrap;margin-left:10px}nav{margin-left:auto}.btn{padding:12px 19px;border-radius:7px;background:var(--ink);color:white;font-weight:bold;display:inline-flex;align-items:center;justify-content:center;gap:10px}.gold{background:var(--gold);color:var(--ink)}.outline{border:1px solid #ffffff59;background:transparent}main{padding:22px 0}.board{display:grid;grid-template-columns: minmax(0,2.1fr) minmax(350px,1fr);gap:18px}.box{border:1px solid #cfc6b2;border-radius:13px;background:#fffaf0;overflow:hidden;box-shadow:0 3px 8px #42321a0a}.map{position:relative;background:#e6dfc3;min-height:100%}#atlas{position:absolute;width:100%;height:100%;display:block;touch-action:pan-y}.pin{cursor:pointer}.pin text,.city{paint-order:stroke;stroke:#f6eed5;stroke-width:4;stroke-linejoin:round;fill:#162f39;font:bold 16px Arial}.pin:hover text,.selected text{fill:#942616}.pin:hover .disc,.selected .disc{stroke:#ffdc88;stroke-width:4}.pin:hover .halo,.selected .halo{opacity:1}.halo{opacity:0}.country{font: bold 21px Georgia;letter-spacing:5px;fill:#514a36;opacity:.76}.city{font:italic 16px Georgia}.tools,.legend{position:absolute;background:#fffaf0f5;border:1px solid #b5ab93;border-radius:8px;box-shadow:0 2px 6px #44341d21}.tools{right:14px;top:14px;display:grid}.tools button{font-size:23px;width:40px;height:40px;line-height:1}.tools button+button{border-top:1px solid #ddd3c1}.legend{bottom:13px;left:13px;padding:9px 13px;font-size:13px;gap:13px}.legend span{display:flex;align-items:center;gap:6px}.legend svg{width:24px;height:24px}aside{display:flex;flex-direction:column}#art{width:100%;display:block;background:#eadbb5}#story{flex:1;padding:22px 25px 10px}.tag{color:var(--red)}h2{font-size:clamp(28px,2.3vw,38px);margin:10px 0 14px}p{margin:12px 0}.why{border-left:3px solid #c39b53;background:#f4ecd8;padding:12px 15px;font-size:15px;margin-top:18px}.why b{display:block;color:#805719;margin-bottom:4px}aside .row{padding:14px 25px 22px;justify-content:space-between}.back{background:#fffaf0;color:var(--ink);border:1px solid #cfc6b2}#count{font-size:14px;color:#625f54;white-space:nowrap}.timeline{margin-top:18px;padding:17px 22px}.timeline .row{justify-content:space-between}h3{font-size:22px}.muted,footer{font-size:14px;color:#625f54}#line{display:flex;position:relative;margin-top:14px;overflow:auto;padding:3px 0}#line button{position:relative;flex:1;min-width:100px;font-size:14px}#line button:before{content:'';position:absolute;top:13px;left:0;right:0;height:2px;background:#d3c7ac}#line b{display:block;font: bold 21px Georgia;margin-bottom:3px}#line i{position:relative;display:block;width:14px;height:14px;background:#fdf8eb;border:2px solid #aa9670;border-radius:50%;margin:7px auto 9px}#line .on{color:var(--red);font-weight:bold}#line .on i{background:var(--red);border-color:#fff;box-shadow:0 0 0 3px var(--red)}footer{display:flex;justify-content:space-between;margin:13px 3px}footer button{text-decoration:underline}dialog{border:none;padding:26px;border-radius:14px;width:min(92%,560px);color:var(--ink);background:#fffaf0;max-height:90dvh}dialog::backdrop{background:#102332ad}.close{float:right;font-size:26px;line-height:1.1;padding:0 5px}a{color:#235667}.answer{display:block;padding:13px;border:1px solid #c4b8a2;width:100%;text-align:left;margin:10px 0;border-radius:7px}.answer:disabled{opacity:1}.right{background:#d1e6ce}.wrong{background:#f8d7cb}#feedback{margin-top:16px}.route{stroke-dasharray:7 6;animation:move 2s linear infinite}@keyframes move{to{stroke-dashoffset:-39}}@media(prefers-reduced-motion:reduce){.route{animation:none}}
+@media(min-width:1001px){.map{aspect-ratio:840/590;width:100%}}
+@media(max-width:1000px){.board{grid-template-columns:1fr}.map{aspect-ratio:840/590}#art{display:none}header>div{flex-wrap:wrap}.timeline{margin:12px 0}.board{gap:12px}main{padding:12px 0}nav{gap:8px}.btn{padding:11px 14px}}
+@media(max-width:700px){header>div{gap:9px;padding:12px 0}header svg{width:38px;height:44px}h1{font-size:24px}small{font-size:10px}h1 span{font-size:16px;margin-left:3px}nav{width:100%}nav button{flex:1;font-size:14px}.map{aspect-ratio:1.26}.legend{font-size:11px;gap:8px;bottom:4px;left:5px;padding:3px 5px}.legend svg{width:17px;height:17px}.tools{right:4px;top:4px}.tools button{width:31px;height:31px;font-size:19px}#story{padding:17px 17px 4px}aside .row{padding:12px 17px}.muted{display:none}footer{gap:10px;font-size:12px}.timeline{padding:14px}.pin text{font-size:18px}.city{font-size:18px}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:10px}
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-height:44px}
+button:active{filter:brightness(.85)}
+.map{min-width:0;isolation:isolate;position:relative;min-height:0;align-self:stretch;aspect-ratio:auto;background:#e8dfbf}
+#surface{position:absolute;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+#surface:active{cursor:grabbing}
+#atlas{pointer-events:none;touch-action:none}
+#over{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.spot{position:absolute;left:0;top:0;width:44px;height:44px;display:grid;place-items:center;pointer-events:auto;touch-action:none;border-radius:50%;font: bold 14px/1.1 Arial,sans-serif}
+.spot svg{width:36px;height:36px;filter:drop-shadow(0 1px 2px #25332855);overflow:visible}
+.spot strong,.place{white-space:nowrap;position:absolute;top:0;left:0;color:#182f3a;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fffbe7,1px 1px 0 #fffbe7,-1px -1px 0 #fffbe7,1px -1px 0 #fffbe7,-1px 1px 0 #fffbe7}
+.place{pointer-events:none;font:italic 14px/18px Georgia,serif}
+.spot strong{display:block;line-height:20px;padding:1px 3px}
+.spot.active{z-index:2}
+.spot.active svg{width:42px;height:42px;filter:drop-shadow(0 1px 2px #50352077)}
+.spot.active strong{font-size:15px;background:#172f3d;color:#fff9eb;text-shadow:none;padding:3px 8px;border-radius:6px;box-shadow:0 2px 6px #182f3a26}
+.spot.active .disc{stroke:#ffe09f;stroke-width:3}
+.spot[hidden],.place[hidden],.spot strong[hidden]{display:none}
+.spot:hover .disc{stroke:#f6cb75}
+.map .tools,.map .mapBtn{z-index:3;right:10px;box-shadow:0 2px 7px #3a2f1e22;background:#fffaf0;border:1px solid #c0b59b;border-radius:10px}
+.map .tools{top:auto;bottom:10px}
+.map .tools button,.map .mapBtn{width:44px;height:44px;display:grid;place-items:center}
+.map .tools button{font:24px/1 Arial}
+.mapBtn{position:absolute;top:10px}
+.map .overview{left:10px;right:auto;top:10px;width:auto;display:flex;gap:7px;padding:0 12px;font:bold 14px Arial}
+.mapBtn svg,.step svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.legend{pointer-events:none}
+#strip,.fulltitle{display:none}
+#atlas .country{opacity:.55}
+#atlas .city{display:none}
+#atlas.quiet .country,#atlas.quiet .watername,#atlas.quiet .towns,#atlas.quiet .texture{display:none}
+#atlas.near .country,#atlas.near .watername{opacity:.28}
+#atlas.near .texture,#atlas.near #trees{opacity:.2}
+#atlas .route{vector-effect:non-scaling-stroke;stroke-width:2.5}
+#art{max-height:180px}
+#prev,.close{width:46px;padding:0;min-width:44px}
+.close{margin:-10px -12px 0 2px}
+dialog{max-height:88vh;max-height:88dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#102332b5}
+body:has(dialog[open]){overflow:hidden}
+#feedback button{width:100%}
+#story{touch-action:pan-y pinch-zoom}
+#story .tag{display:flex;align-items:center;gap:8px;letter-spacing:1px}
+#story .tag svg{width:24px;height:24px}
+#story .tag span{margin-left:auto;color:#736c5c;font-size:12px;letter-spacing:0;text-transform:none}
+#story .tag span{display:none}
+footer button{min-width:96px}
+footer{align-items:center}
+#strip{min-width:0;align-items:center;background:var(--ink);color:#fff7e2;gap:0;position:relative}
+.step{display:grid;place-items:center;width:46px;height:54px;flex-shrink:0;color:var(--gold)}
+#dates{display:flex;flex:1;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;gap:3px;padding:5px 0;align-items:center;-webkit-overflow-scrolling:touch}
+#dates::-webkit-scrollbar{display:none}
+#dates button{font: bold 17px Georgia,serif;min-width:62px;flex:1 0 62px;border-radius:8px;color:#e9e5d9}
+#dates button[aria-pressed=true]{background:#ecca83;color:#182e38}
+#dates button:focus-visible{outline-offset:-3px}
+#strip .step:first-child{box-shadow:6px 0 9px -5px #071722;z-index:1}
+#strip .step:last-child{box-shadow:-6px 0 9px -5px #071722;z-index:1}
+#mapBlock{display:contents}
+@media(min-width:1001px){.board{grid-template-rows:minmax(min(44vw,650px),auto)}}
+@media(max-width:1000px){
+  .map{height:clamp(290px,49vh,540px);height:clamp(290px,49svh,540px);border:0;border-radius:0}
+  #mapBlock{display:block;min-width:0;overflow:hidden;border-radius:13px;border:1px solid #cfc6b2}
+  #strip{display:flex}
+  .board{grid-template-columns:minmax(0,1fr)}
+  .timeline{display:none}
+  #story .tag span{display:block}
+  #story{padding:18px 22px 4px}
+  aside .row{padding:12px 22px 18px}
+  #story h2{margin:8px 0 10px}
+  .why{margin:14px 0 0}
+  .btn{min-height:44px}
+  .legend{display:none}
+  header>div{padding:12px 0}
+  header>div>svg{width:46px;height:46px}
+  header>div{gap:10px}
+  nav .btn{padding:10px 14px}
+}
+@media(max-width:700px){
+  header{border:0}
+  header>div, main{width:100%}
+  header>div{padding:11px 14px 10px;gap:9px}
+  header>div>svg{width:40px;height:40px}
+  small{letter-spacing:1.5px;margin:0 0 3px;font-size:10px}
+  h1{font-size:clamp(21px,6.3vw,30px);letter-spacing:-.3px}
+  h1 span{font-size:.68em;margin-left:4px;letter-spacing:0}
+  nav{gap:9px}
+  nav .btn{font-size:14px;gap:6px;padding:9px 5px}
+  main{padding:0 0 env(safe-area-inset-bottom,0px)}
+  #mapBlock{border:none;border-radius:0}
+  .map{height:clamp(263px,36vh,360px);height:clamp(263px,36svh,360px)}
+  .board{gap:0}
+  aside.box{border-radius:0;border:0;box-shadow:none}
+  #story{padding:17px 18px 4px}
+  #story h2{font-size:clamp(25px,7vw,32px);line-height:1.13}
+  #story p{margin:9px 0;font:16px/1.45 Arial,sans-serif}
+  #story .tag{font-size:12px}
+  .why{font-size:15px;padding:11px 13px}
+  aside .row{padding:12px 18px 18px}
+  #next{flex:1}
+  #count{display:none}
+  #prev{width:58px}
+  footer{padding:0 15px;gap:10px;margin:6px 0}
+  footer button{font-weight:bold;font-size:13px}
+  dialog{width:calc(100% - 24px);padding:20px 17px;max-height:90vh;max-height:90dvh}
+  dialog h2{font-size:24px;line-height:1.16}
+  .close{margin:-9px -9px 0 4px}
+  .answer{text-align:left;line-height:1.35;padding:12px}
+  .map .tools,.map .mapBtn{right:8px}
+  .map .overview{left:8px;right:auto;top:8px;padding:0 10px;font-size:13px}
+  .map .tools{bottom:8px}
+  .mapBtn{top:8px}
+}
+@media(max-width:360px){header>div{padding:10px 10px 8px;gap:7px}nav .btn{font-size:13px}#story{padding:14px 14px 3px}#dates button{min-width:54px;flex-basis:54px}#story .tag{letter-spacing:.6px}}
+@media(max-height:510px) and (orientation:landscape) and (max-width:1000px){
+  header>div{flex-wrap:nowrap;justify-content:space-between;padding:6px 10px;width:100%}
+  header>div>svg,small{display:none}
+  h1{font-size:20px}
+  nav{width:auto}nav .btn{font-size:13px;padding:6px 9px}
+  main{width:100%;padding:0}
+  .board{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(255px,1fr);gap:0;align-items:start}
+  #mapBlock{position:sticky;top:0;border-radius:0;border:0}
+  .map{height:calc(100vh - 54px);height:calc(100svh - 54px);min-height:235px}
+  aside.box{border:0;border-radius:0}#story{padding:14px 14px 4px}
+  #story h2{font-size:23px}
+}
+body.expanded{overflow:hidden}
+body.expanded #mapBlock{position:fixed;inset:0;height:100vh;height:100dvh;background:var(--ink);z-index:9;display:flex;flex-direction:column;border:0;border-radius:0;overflow:hidden;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.expanded .map{flex:1;width:100%;min-height:0;height:auto;border:0;border-radius:0}
+.expanded #strip{display:flex;flex-shrink:0}
+.expanded .fulltitle{display:flex;align-items:center;justify-content:space-between;padding:0 14px;gap:10px;color:#fff9e9;min-height:52px;font: bold 18px/1.14 Georgia,serif}
+.fulltitle button{color:var(--gold);font: bold 14px Arial;flex-shrink:0}
+.expanded .legend{display:none}
+.expanded .map .tools{bottom:14px}
+.expanded header,.expanded aside,.expanded .timeline,.expanded footer{visibility:hidden}
+#dates{scroll-snap-type:x mandatory;gap:0;scroll-padding:0}
+#dates button{flex:0 0 25%;min-width:0;scroll-snap-align:start}
+@media(max-width:350px){#dates button{flex-basis:33.333333%}}
+@media(min-width:450px){#dates button{flex-basis:20%}}
+@media(min-width:540px){#dates button{flex-basis:16.666667%}}
+@media(min-width:660px){#dates button{flex-basis:12.5%}}
+@media(min-width:790px){#dates button{flex-basis:10%}}
+#dates button{scroll-snap-stop:normal}
+#atlas .country text,#atlas .watername text{transition:none}
+#over .region{font:bold 12px/18px Georgia,serif;color:#756b50;text-shadow:none;text-transform:uppercase;letter-spacing:2px;opacity:.86}
+#over .ocean{font:italic 14px/18px Georgia,serif;color:#154759;text-shadow:0 0 5px #bde1df;opacity:1}
+#atlas .country,#atlas .watername{display:none}
+#mapBlock .map .legend{flex-wrap:wrap}
+@media(max-width:1000px){#atlas .texture{display:none}#surface:after{content:'';position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#5c4c2514 .6px,transparent .8px);background-size:3px 3px;z-index:-1}}
+#overviewTitle{display:none}
+.expanded.hasroom #overviewTitle{display:block;text-align:center;position:absolute;top:15%;width:100%;font:24px/1.2 Georgia,serif;color:#665a3d;pointer-events:none}
+.expanded.hasroom .map .legend{display:flex;justify-content:center;left:50%;transform:translateX(-50%);width:230px;bottom:6%;font-size:13px;gap:10px 15px;padding:12px}
+.expanded.hasroom .legend svg{width:24px;height:24px}
+@media(max-width:360px){.expanded.hasroom .map .legend{width:200px;gap:8px;left:43%}}
+@media(max-height:510px) and (orientation:landscape) and (max-width:1000px){
+ .map{height:calc(100vh - 116px);height:calc(100svh - 116px);min-height:200px}
+ #dates button{flex-basis:25%}
+ nav .btn{white-space:nowrap;flex:auto}
+ nav .btn span{display:none}
+ #story .tag span{display:none}
+}
+@media(max-height:510px) and (orientation:landscape) and (max-width:645px){
+ #dates button{flex-basis:33.333333%}
+}
+@media(max-width:1000px){
+ #story .tag span{white-space:nowrap}
+ .map .mapBtn,.map .tools{background:#fffcf2}
+ .spot strong{font-family:Arial,sans-serif}
+}
+</style>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<g id="rose" stroke="currentColor" fill="none"><circle r="23"/><circle r="19"/><path d="M-19-19 19 19M19-19-19 19"/><path fill="currentColor" d="M0-31 6-6 31 0 6 6 0 31-6 6-31 0-6-6Z"/><path fill="#18323f" d="M0 0V-26L5-5ZM0 0H26L5 5ZM0 0V26L-5 5ZM0 0H-26L-5-5Z"/></g>
+<g id="sword" stroke="#fff9e3" stroke-width="2" fill="#fff9e3" stroke-linecap="round"><path d="M-8 8 7-7M-8 3-3 8M8 8-7-7M8 3 3 8"/><path stroke="none" d="M-9-9-4-7 1 0-1 2-7-4ZM9-9 4-7-1 0 1 2 7-4Z"/></g>
+<g id="anchor" fill="none" stroke="#fff9e3" stroke-width="2"><circle cy="-7" r="2.4"/><path d="M0-5V9M-5-3H5M-9 1Q0 16 9 1M-9 5V1H-5M9 5V1H5"/></g>
+<path id="fort" fill="#fff9e3" d="M-9 8V-8H-6V-5H-3V-8H3V-5H6V-8H9V8H3V4A3 3 0 0 0-3 4V8Z"/>
+<path id="peace" fill="#fff9e3" d="M-8 10Q-3-3 3-5L-4 3Q7 2 9-10Q-4-9-5 2Z"/>
+</defs></svg>
+<header><div><svg width="66" height="66" viewBox="-34 -34 68 68" color="#ecca83"><use href="#rose"/></svg><div><small>Атлас истории · 8 класс</small><h1>Северная война <span>1700–1721</span></h1></div><nav><button class="btn outline" onclick="intro()">Причины и итоги</button><button class="btn gold" onclick="quiz(0)">Проверить себя <span>→</span></button></nav></div></header>
+<noscript><p style="padding:16px">Для интерактивной карты открой страницу сайта в Safari или Chrome с включённым JavaScript.</p></noscript><main><div class="board"><div id="mapBlock"><div class="fulltitle"><span id="fullName"></span><button onclick="expandMap()">К описанию ↓</button></div><section class="map box" aria-label="Интерактивная карта">
+<div id="surface"><svg aria-hidden="true" id="atlas" viewBox="0 0 840 590" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="grid" width="135" height="80" patternUnits="userSpaceOnUse"><path d="M135 0H0V80" stroke="#695a32" stroke-opacity=".15" fill="none"/></pattern>
+<pattern id="waves" width="35" height="19" patternUnits="userSpaceOnUse"><path d="M2 5q4 3 8 0t8 0m3 9q4 3 8 0" fill="none" stroke="#417b80" opacity=".27"/></pattern>
+<filter id="paper"><feTurbulence baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter>
+<g id="tree" fill="#506c4e"><path d="M0-14-4-6H-2L-6 0H-1V3H1V0H6L2-6H4Z"/></g>
+<g id="grove"><use href="#tree"/><use href="#tree" x="9" y="4"/><use href="#tree" x="-10" y="5"/><use href="#tree" x="4" y="-6"/></g>
+<g id="ship" stroke="#384c4a" stroke-width="1.5" stroke-linejoin="round"><path d="M-37 12L27 12 41 4 24 24H-21Z" fill="#504737"/><path d="M-28 16H27M-23 20H23" stroke="#dec69a"/><path d="M-17 13V-29M2 13V-41M21 13V-22M25 14L47-3M-34 11 2-35 35 9" fill="none"/><path fill="#ffefc6" d="M-9-32H13Q9-26 14-18H-11Q-6-24-9-32ZM-11-15H15Q9-4 17 8H-13Q-7-5-11-15ZM-28-19H-15Q-11-5-15 6H-31Q-24-5-28-19ZM21-18 37 4 20 8Z"/><path fill="#aa4632" d="M2-41-17-37 2-34Z"/><path d="M-35 26H34M-24 30H18" stroke-width="1"/></g>
+<marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 6 3 0 6Z" fill="#a43825"/></marker>
+</defs>
+<rect width="840" height="590" fill="#e8dfbf"/>
+<path fill="#d4d8ac" d="M0 0H585L550 92 481 112 527 201 492 260 327 312 195 362 0 290Z"/>
+<path fill="#ece1c7" d="M0 360 262 309 433 263 518 306 551 377 603 492 525 590H0Z"/>
+<g fill="#91c6c6" stroke="#527c77" stroke-width="1.6" stroke-linejoin="round">
+<path id="sea" d="M-10 202 20 192 44 179 56 196 71 186 78 203 89 216 85 239 105 249 93 266 102 281 90 300 108 305 132 301 140 286 166 276 185 278 192 245 201 227 197 207 215 204 225 193 213 180 247 165 235 151 254 143 242 132 265 122 253 104 232 86 220 62 226 54 210 45 226 22 230-10H362L349 10 324 25 337 39 320 58 328 73 339 80 333 94 352 105 359 117 374 122 380 134 398 124 418 118 433 115 452 114 473 101 489 102 505 96 521 96 527 111 541 118 575 123 552 128 533 127 528 139 512 139 495 143 477 142 449 143 432 151 414 143 390 146 386 158 379 169 390 177 408 177 417 185 405 194 415 213 408 228 391 243 364 226 358 210 341 202 323 221 321 242 326 260 324 282 318 298 296 302 288 311 266 304 258 323 242 344 235 330 218 328 189 333 167 341 150 353 138 350 122 361 103 350 91 357 70 353 49 366 18 356-10 362Z"/>
+<use href="#sea" fill="url(#waves)" stroke="none"/>
+<path d="M595 123 584 109 589 96 599 85 614 76 626 82 637 74 648 92 640 111 628 120 621 130Z M677 74 661 56 670 32 684 42 699 23 705 47 695 61 702 81Z M490 166 504 168 507 185 499 195 507 205 498 218 484 214 494 197 486 187Z M590 259Q582 242 603 246L610 257Z M119 146 125 116 156 129 148 156Z M154 187 160 148 166 172Z"/>
+</g>
+<g fill="#dedcb7" stroke="#527c77"><path d="M356 179 370 177 379 185 369 196 347 203 353 190 342 185Z M350 169 363 160 371 169 360 176Z M242 218 257 209 251 232 236 248 231 233Z M181 275 210 218 199 253Z M271 115 276 104 289 111 284 125 274 122Z M298 116 308 110 311 120 302 124Z M51 289 64 274 81 283 87 303 74 320 51 310Z M7 287 34 277 42 296 25 313 13 304Z M39 333 60 320 75 330 62 340Z M117 319 125 314 130 322 120 326Z"/><path d="M-10 228 15 221 41 208 32 238 41 255 27 271 2 279 1 315-10 334Z"/></g>
+<g stroke="#709f9e" stroke-width="2.1" fill="none"><path d="M575 123Q581 128 595 123M604 126Q578 174 595 191T595 248M393 244Q421 281 463 285T537 296Q602 304 643 259M654 322Q561 332 578 375T578 444Q605 461 579 492T644 554L656 590M311 300Q344 322 372 315T446 323M253 336Q297 388 255 420T284 500L246 590M759 290Q744 301 772 310T831 324"/></g>
+<rect width="840" height="590" fill="url(#grid)"/><g id="trees" opacity=".48"/><rect class="texture" width="840" height="590" filter="url(#paper)" opacity=".21" style="mix-blend-mode:multiply" pointer-events="none"/>
+<g class="country" text-anchor="middle"><text x="129" y="81" transform="rotate(-16 129 81)">ШВЕЦИЯ</text><text x="445" y="49" style="font-size:16px">ФИНЛЯНДИЯ</text><text x="696" y="212">РОССИЯ</text><text x="341" y="469" transform="rotate(-9 341 469)">РЕЧЬ ПОСПОЛИТАЯ</text><text x="55" y="343" style="font-size:15px">ДАНИЯ</text></g>
+<g class="watername" font-family="Georgia" font-style="italic" fill="#285965" text-anchor="middle" letter-spacing="3"><text transform="translate(282 241) rotate(-64)" font-size="16">Балтийское море</text></g>
+<use href="#ship" transform="translate(173 220) scale(.65)"/><use href="#ship" transform="translate(274 58) scale(.74)"/>
+<g transform="translate(78 454)" color="#80653e"><use href="#rose" transform="scale(1.48)"/><text y="-52" text-anchor="middle" fill="#634d30" font-family="Georgia">С</text></g>
+<g class="city"><text x="228" y="152" text-anchor="end">Стокгольм</text><text x="763" y="282" text-anchor="middle">Москва</text><text x="548" y="491">Киев</text><text x="238" y="421" text-anchor="end">Варшава</text><text x="617" y="247">Новгород</text><text x="506" y="236">Псков</text><text x="415" y="177">Ревель</text></g>
+<g class="towns" fill="#443d30" stroke="#fff3cd" stroke-width="1.5"><circle cx="244" cy="147" r="5"/><circle cx="773" cy="290" r="5"/><circle cx="579" cy="502" r="4"/><circle cx="244" cy="431" r="4"/><circle cx="603" cy="239" r="4"/><circle cx="521" cy="229" r="4"/><circle cx="425" cy="142" r="4"/></g>
+<g id="routes"/></svg><svg width="100%" height="100%" style="position:absolute;pointer-events:none" aria-hidden="true"><g id="guides" fill="#51452e" stroke="#51452e" stroke-width="1.25"/></svg><div id="over"></div></div>
+<div id="overviewTitle">Северная война · 1700–1721</div><button class="mapBtn overview" onclick="zoom(0)"><svg viewBox="0 0 24 24"><path d="M2 5 9 2 15 5 22 2V19L15 22 9 19 2 22ZM9 2V19M15 5V22"/></svg><span id="homeText">Вся карта</span></button>
+<button class="mapBtn" aria-label="Развернуть карту" aria-expanded="false" id="full" onclick="expandMap()"><svg viewBox="0 0 24 24"><path id="fullIcon" d="M4 9V4H9 M15 4H20V9 M4 15V20H9 M15 20H20V15"/></svg></button>
+<div class="tools"><button id="in" aria-label="Приблизить" onclick="zoom(1.35)">+</button><button id="out" aria-label="Отдалить" onclick="zoom(1/1.35)">−</button></div><div class="legend" id="legend"></div></section>
+<div id="strip"><button class="step" id="older" aria-label="Предыдущий год" onclick="show(current-1)"><svg viewBox="0 0 24 24"><path d="M15 5 8 12 15 19"/></svg></button><div id="dates" aria-label="Выбери год"></div><button class="step" id="newer" aria-label="Следующий год" onclick="show(current+1)"><svg viewBox="0 0 24 24"><path d="M9 5 16 12 9 19"/></svg></button></div></div>
+<aside class="box"><svg id="art" viewBox="0 0 420 150"></svg><div id="story" aria-live="polite"></div><div class="row"><button id="prev" class="btn back" onclick="show(current-1)" aria-label="Назад">←</button><span id="count"></span><button class="btn" id="next" onclick="current===events.length-1?quiz(0):show(current+1)"></button></div></aside></div>
+<section class="box timeline"><div class="row"><h3>Ход войны</h3><span class="muted">Выбери год или нажми на метку на карте</span></div><div id="line"></div></section>
+<footer><span>Учебная карта-схема · Даты по новому стилю</span><button onclick="sources()">Об этой карте</button></footer></main>
+<dialog id="modal"><button class="close" aria-label="Закрыть" onclick="this.parentNode.close()">×</button><div id="content"></div></dialog>
+<script>
+const $=id=>document.getElementById(id), types=[['sword','#a63929','Битва'],['fort','#486745','Крепость'],['anchor','#215575','Флот'],['peace','#92651d','Мир']];
+const events=[
+[1700,'Нарва',0,516,145,8,35,'30 ноября','Битва под Нарвой','Русская армия осадила шведскую крепость Нарву. Во время снежной бури войска Карла XII атаковали растянутые позиции осаждавших и прорвали их. Россия потерпела поражение.','Пётр I ускорил перестройку армии. Солдат учили действовать вместе, а на заводах отливали новые пушки.','M600 236Q572 178 532 153'],
+[1702,'Нотебург',1,603,120,19,-13,'22 октября','Взятие Нотебурга','Шведская крепость стояла на острове там, где Нева вытекает из Ладожского озера. После долгого штурма гарнизон сдался. Пётр дал крепости имя Шлиссельбург — «ключ-город».','Россия получила контроль над истоком Невы. Чтобы выйти к морю, оставалось пройти до её устья.',''],
+[1703,'Петербург',1,568,124,31,42,'27 мая','Основание Петербурга','Войска Петра I взяли крепость Ниеншанц в низовьях Невы. На Заячьем острове заложили новую крепость, будущую Петропавловскую. Так началась история Санкт-Петербурга.','Крепость защищала выход к Финскому заливу. Рядом выросли порт и верфь, где строили корабли.',''],
+[1704,'Нарва',1,516,145,8,35,'20 августа','Возвращение к Нарве','Через четыре года русская армия снова осадила Нарву. На этот раз артиллерия пробила бреши в стенах. Солдаты пошли на штурм и взяли крепость.','Сравни две осады одного города. В 1704 году лучше подготовленная армия смогла закрепиться у Финского залива.','M521 225Q547 191 523 162'],
+[1708,'Лесная',0,604,379,22,6,'9 октября','Битва у Лесной','Корпус генерала Левенгаупта вёз Карлу XII продовольствие и боеприпасы. У деревни Лесной его настигли войска Петра I. Часть шведов добралась до короля, но почти весь обоз был потерян.','Без запасов шведской армии было труднее пережить зиму. Пётр назвал эту победу «матерью Полтавской баталии».','M404 253Q502 279 590 366'],
+[1709,'Полтава',0,687,537,21,6,'8 июля','Полтавская битва','Карл XII осадил Полтаву. На подступах к русскому лагерю шведов задержали редуты — небольшие земляные укрепления. В решающем бою армия Петра I победила. Карл бежал в османские владения.','Это был перелом войны. Дания и Саксония вернулись в союз с Россией. Но борьба за Балтику продолжалась ещё 12 лет.','M573 343Q633 328 639 416T679 520'],
+[1710,'Рига',1,408,242,22,7,'15 июля','Капитуляция Риги','После долгой осады шведский гарнизон Риги сдался армии Бориса Шереметева. В том же году русские войска заняли Выборг и Ревель, нынешний Таллин.','Рига была крупным портом в устье Западной Двины. Теперь Россия контролировала важные торговые пути к Балтике.',''],
+[1714,'Гангут',2,378,135,-7,31,'7 августа','Победа у Гангута','У полуострова Гангут шведские корабли перекрыли путь русскому флоту. Когда ветер стих, тяжёлые парусники почти остановились. Русские галеры на вёслах обошли их и взяли на абордаж отдельный отряд.','Первая крупная морская победа России открыла галерам путь к Аландским островам.',''],
+[1720,'Гренгам',2,312,120,-19,-15,'7 августа','Бой у Гренгама','У Аландских островов русские галеры под командованием Михаила Голицына вступили в бой со шведской эскадрой. В тесном проливе большим кораблям было трудно маневрировать. Русские моряки захватили четыре фрегата.','В узких проливах манёвренность гребных судов оказалась важнее размера кораблей. Россия укрепила свои позиции на Балтике.',''],
+[1721,'Ништадт',3,336,88,21,-4,'10 сентября','Ништадтский мир','Россия и Швеция подписали мир. За Россией закрепили Эстляндию, Лифляндию, Ингерманландию и часть Карелии с Выборгом. Россия вернула Швеции основную часть занятой Финляндии.','Россия закрепила выход к Балтике. В том же году Пётр I принял титул императора, а Россия стала империей.','']
+];
+const atlas=$('atlas'),modal=$('modal'),line=$('line');
+let current=0,cx=420,cy=295;
+function icon(t,r=15){return '<circle class="disc" r="'+r+'" fill="'+types[t][1]+'" stroke="#fff6d8" stroke-width="2"/><use href="#'+types[t][0]+'"/>'}
+$('legend').innerHTML=types.map((t,i)=>'<span><svg viewBox="-17 -17 34 34">'+icon(i)+'</svg>'+t[2]+'</span>').join('');
+$('trees').innerHTML=[[64,124],[94,109],[151,40],[33,50],[124,253],[389,21],[487,83],[537,54],[723,92],[744,105],[776,80],[696,151],[798,381],[738,442],[725,459],[482,404],[458,411],[341,363],[174,491],[153,478],[438,535],[420,549],[535,311],[659,267],[671,277],[87,390],[310,526],[560,206],[535,348],[370,390]].map(([x,y])=>'<use href="#grove" x="'+x+'" y="'+y+'"/>').join('');
+line.innerHTML=events.map(([year,name],i)=>'<button onclick="show('+i+')"><i></i><b>'+year+'</b>'+name+'</button>').join('');
+function show(i){if(i<0||i>=events.length)return;
+current=i;let [year,name,t,x,y,a,b,date,title,body,result,path]=events[i];
+$('story').innerHTML='<div class="tag">'+symbol(t,18)+date+' '+year+' года<span>'+(i+1)+' из 10</span></div><h2>'+title+'</h2><p>'+body+'</p><div class="why"><b>Почему это важно?</b>'+result+'</div>';
+$('count').textContent=(i+1)+' из '+events.length;$('prev').disabled=!i;$('next').textContent=i===9?'К тесту →':'Далее →';
+[...line.children].forEach((el,k)=>{el.className=k===i?'on':'';el.setAttribute('aria-pressed',k===i)});
+selectEvent(i);
+$('routes').innerHTML=path?'<path class="route" d="'+path+'" stroke="#a43825" stroke-width="3" fill="none" marker-end="url(#arrow)"/>':'';
+art(t);focusMap();view();
+if(compact.matches&&!expanded&&$('mapBlock').getBoundingClientRect().top<-10)$('mapBlock').scrollIntoView({block:'start'});
+}
+function art(t){
+let tower=(x,y)=>'<g transform="translate('+x+' '+y+')"><path fill="#425357" d="M-19 60V0H19V60Z"/><path fill="#273f46" d="M-23 0 0-34 23 0ZM-18 2H18V6H-18Z"/><path stroke="#f8d492" stroke-width="3" d="M-9 12v7M0 12v7M9 12v7"/><path stroke="#263b40" d="M0-31V-49"/><path fill="#a8422f" d="M0-49 22-46 15-42 23-38 0-40Z"/></g>';
+$('art').innerHTML='<rect width="420" height="150" fill="#e5ce9e"/><circle cx="301" cy="68" r="47" fill="#fff1bc"/><path fill="#b9ac86" d="M0 91Q45 57 112 86T265 85T420 66V150H0Z"/><path fill="#788579" d="M0 85Q71 109 155 94T298 99T420 79V150H0Z"/>'+Array.from({length:34},(_,i)=>'<path stroke="#795832" opacity=".23" d="M'+(i*67%420-20)+' '+(i*23%85)+'h'+(i*9%65+15)+'"/>').join('')+
+(t>=2?'<path fill="#739698" d="M0 106H420V150H0Z"/><use href="#ship" transform="translate(143 79) scale(1.7)"/><use href="#ship" transform="translate(312 104) scale(.74)"/>': '<path fill="#495c57" d="M130 90H420V150H130Z"/>'+tower(177,77)+tower(268,55)+tower(384,80)+'<path stroke="#253c42" stroke-width="9" stroke-dasharray="10 5" d="M130 90H420"/><path fill="#243f45" d="M0 110Q48 85 155 119T420 112V150H0Z"/><g transform="translate(83 100) rotate(-17)" fill="#172f39"><path d="M-45 0V-16H51V-19H60V3H51V0Z"/><circle cy="11" r="22" stroke="#c49f69" stroke-width="3"/><path d="M-17 11H17M0-6V28M-12-1 12 23M12-1-12 23" stroke="#c49f69" stroke-width="2"/></g>')+'<rect width="420" height="150" filter="url(#paper)" opacity=".32" style="mix-blend-mode:multiply"/>';
+}
+const surface=$('surface'), over=$('over'), dates=$('dates'), compact=matchMedia('(max-width:1000px)');
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+let width=0,height=0,scale=1,minimum=1,home=1,expanded=false,mode='focus',savedTop=0;
+const spots=[],places=[],multi=new Map();
+const regions=[['Швеция',126,77],['Финляндия',486,44],['Россия',702,210],['Речь Посполитая',344,455],['Дания',60,339],['Балтийское',280,250]];
+const towns=[['Стокгольм',244,147],['Москва',773,290],['Киев',579,502],['Варшава',244,431],['Новгород',603,239],['Псков',521,229],['Ревель',425,142]];
+const point=(x,y)=>[(x-cx)*scale+width/2,(y-cy)*scale+height/2];
+const labels=['Нарва','Нотебург','Петербург','Нарва','Лесная','Полтава','Рига','Гангут','Гренгам','Ништадт'];
+const full=$('full');
+function symbol(t,r){return '<svg viewBox="-20 -20 40 40" aria-hidden="true">'+icon(t,r)+'</svg>'}
+function build(){
+ events.forEach(([year,n,type,X,Y],i)=>{
+  let button=document.createElement('button');
+  button.textContent=year;button.setAttribute('aria-label',year+' · '+n);button.onclick=()=>show(i);dates.append(button);
+  if(i===3)return;
+  let btn=document.createElement('button');btn.className='spot';btn.innerHTML=symbol(type,16)+'<strong>'+labels[i]+'</strong>';
+  btn.onclick=e=>{if(e.detail!==0&&suppress)return;show(i===0&&current===0?3:i)};
+  over.append(btn);spots.push({btn,i,X,Y,label:btn.lastChild});
+ });
+ [...towns,...regions].forEach(([name,X,Y],idx)=>{let label=document.createElement('span'),region=idx>=towns.length,ocean=name==='Балтийское';label.className='place'+(region?' region':'')+(ocean?' ocean':'');label.textContent=ocean?'Балтийское море':name;over.append(label);places.push({label,X,Y,region,ocean})});
+}
+function alignDates(){
+ for(const row of [dates,line]){
+  let node=row.children[current];
+  if(row.clientWidth){
+    const unit=node.getBoundingClientRect().width;
+    const count=Math.round(row.clientWidth/unit);
+    row.scrollLeft=Math.round(unit*Math.max(0,current-Math.floor((count-1)/2)));
+  }
+ }
+}
+function selectEvent(i){
+ for(const p of spots){
+  const k=p.i===0&&i===3?3:p.i, target=p.i===0&&i===0?3:p.i;
+  p.active=k===i;
+  p.btn.classList.toggle('active',p.active);
+  p.btn.setAttribute('aria-label',events[target][8]+' · '+events[target][0]);
+  p.btn.setAttribute('aria-pressed',String(p.active));
+  p.btn.firstChild.outerHTML=symbol(events[k][2],p.active?18:16);
+ }
+ [...dates.children].forEach((el,k)=>el.setAttribute('aria-pressed',String(k===i)));
+ $('older').disabled=i===0;$('newer').disabled=i===9;
+ $('fullName').textContent=events[i][0]+' · '+events[i][8];
+ alignDates();
+}
+function measure(){
+ width=surface.clientWidth;height=surface.clientHeight;
+ if(!width||!height)return;
+ minimum=Math.min(width/840,height/590);
+ home=compact.matches?Math.max(minimum,Math.min(1.55,Math.max(1.1,width/355))):minimum;
+ if(expanded)home=Math.max(1.36,minimum);
+ if(mode==='overview')scale=minimum;
+ else if(mode==='focus')focusMap();
+ else scale=clamp(scale,minimum,Math.max(4,minimum*2));
+ view();alignDates()
+}
+function focusMap(){
+ mode='focus';scale=home;cx=events[current][3];cy=events[current][4];
+ if(compact.matches||expanded){
+  if(current===0||current===3){cx=491;cy=149}
+  if([1,2].includes(current)){cx=560;cy=139}
+  if([7,8,9].includes(current)){cx=361;cy=129}
+  if(current===4){cx=565;cy=342}
+  if(current===5){cx=650;cy=480}
+ }
+}
+function view(){
+ if(!width||!height)return;
+ const w=width/scale,h=height/scale;
+ cx=w>=840?420:clamp(cx,w/2,840-w/2);cy=h>=590?295:clamp(cy,h/2,590-h/2);
+ atlas.setAttribute('viewBox',[cx-w/2,cy-h/2,w,h].join(' '));
+ atlas.classList.toggle('near',scale>1.75);
+ atlas.classList.toggle('quiet',scale<.74);
+ $('out').disabled=scale<=minimum+.0001;$('in').disabled=scale>=Math.max(4,minimum*2)-.001;
+ $('homeText').textContent=scale<=minimum+.0001?'К событию':'Вся карта';
+ layout();
+}
+const intersect=(a,b,p=0)=>a[0]<b[2]+p&&a[2]+p>b[0]&&a[1]<b[3]+p&&a[3]+p>b[1];
+const box=(x,y,r)=>[x-r,y-r,x+r,y+r];
+function layout(){
+ let overview=scale<.82;
+ document.body.classList.toggle('hasroom',expanded&&height-590*scale>365);
+ let reserved=[[width-58,0,width,58],[width-58,height-104,width,height],[0,0,131,58]];
+ if(!compact.matches&&!expanded)reserved.push([0,height-65,415,height]);
+ let used=reserved.slice(), visible=[], active=spots.find(p=>p.active);
+ const sorted=[active,...spots.filter(p=>!p.active)];
+ for(const p of sorted){
+  const [x,y]=point(p.X,p.Y);
+  p.btn.hidden=true;
+  if(x<-2||x>width+2||y<-2||y>height+2)continue;
+  let options=[[0,0]];
+  if(!p.active&&scale>=.8&&(x<11||y<11||x>width-11||y>height-11))continue;
+  if(overview||scale<1.38||p.active){
+   for(const r of [12,22,32,42,52,62]){
+    for(const a of [-Math.PI/2,Math.PI/2,0,Math.PI,-Math.PI/4,Math.PI/4,3*Math.PI/4,-3*Math.PI/4])options.push([Math.cos(a)*r,Math.sin(a)*r]);
+   }
+  }
+  let pos;
+  for(let [dx,dy] of options){
+   let X=clamp(x+dx,22,width-22),Y=clamp(y+dy,22,height-22);
+   if(reserved.some(b=>intersect(box(X,Y,20),b)))continue;
+   if(visible.some(q=>Math.abs(X-q.x)<44&&Math.abs(Y-q.y)<44))continue;
+   pos=[X,Y];break;
+  }
+  if(!pos)continue;
+  p.x=Math.round(pos[0]);p.y=Math.round(pos[1]);p.btn.hidden=false;
+  p.btn.style.transform='translate('+(p.x-22)+'px,'+(p.y-22)+'px)';
+  p.label.hidden=false;
+  visible.push(p);used.push(box(p.x,p.y,p.active?22:18));
+  let len=Math.hypot(p.x-x,p.y-y);
+  p.link=len>20?'<path d="M'+x+' '+y+' L'+p.x+' '+p.y+'"/><circle cx="'+x+'" cy="'+y+'" r="2"/>':'';
+ }
+ $('guides').innerHTML=visible.map(p=>p.link).join('');
+ function attach(p,town){
+  const {label,x,y}=p;
+  const key=p.active?'activeSize':'size';
+  if(!p[key])p[key]=[label.offsetWidth,label.offsetHeight];
+  const [w,h]=p[key];
+  if(p.region){
+   const X=x-w/2,Y=y-h/2,b=[X,Y,X+w,Y+h];
+   if(X<5||Y<5||X+w>width-5||Y+h>height-5||used.some(a=>intersect(a,b,1))){label.hidden=true;return}
+   label.style.transform='translate('+X+'px,'+Y+'px)'+(p.ocean?' rotate(-65deg)':'');used.push(b);return;
+  }
+  const r=town?7:(p.active?24:19);
+  const candidates=[[x+r,y-h/2],[x-r-w,y-h/2],[x-w/2,y+r],[x-w/2,y-r-h],[x+10,y+r],[x-w-10,y+r],[x-w-10,y-r-h],[x+10,y-r-h]];
+  const order=town?[0,1,3,2]:({0:[2,1,0,3],1:[0,3,2,1],2:[2,3,0,1],5:[1,3,0,2],7:[2,0,1,3],8:[1,2,3,0],9:[0,3,1,2]}[p.i]||[0,1,2,3]);
+  for(let k of [...order,4,5,6,7]){
+   let [X,Y]=candidates[k];X=clamp(X,4,width-w-4);Y=clamp(Y,4,height-h-4);
+   let b=[X,Y,X+w,Y+h];
+   if(used.some(a=>intersect(a,b,0)))continue;
+   label.style.transform='translate('+Math.round(X-(town?0:x-22))+'px,'+Math.round(Y-(town?0:y-22))+'px)';
+   used.push(b);return;
+  }
+  if(p.active){
+   for(let dist=24;dist<=124;dist+=5){
+    for(let [X,Y] of [[x-w/2,y+dist],[x-w/2,y-dist-h],[x+dist,y-h/2],[x-dist-w,y-h/2],[x+dist,y+dist],[x-dist-w,y+dist]]){
+     X=clamp(X,4,width-w-4);Y=clamp(Y,4,height-h-4);
+     let b=[X,Y,X+w,Y+h];if(used.some(a=>intersect(a,b)))continue;
+     label.style.transform='translate('+Math.round(X-x+22)+'px,'+Math.round(Y-y+22)+'px)';
+     used.push(b);return;
+    }
+   }
+  }
+  label.hidden=true;
+ }
+ for(let p of visible)attach(p,false);
+ for(let t of places){
+  [t.x,t.y]=point(t.X,t.Y);
+  t.label.hidden=(t.ocean&&scale<1.12)||overview||t.x<5||t.y<6||t.x>width-5||t.y>height-5;
+  if(!t.label.hidden)attach(t,true);
+ }
+}
+function zoom(f){
+ if(!f){
+  if(scale<=minimum+.0001){focusMap();scale=Math.max(scale,Math.min(2.1,minimum*1.7))}
+  else{mode='overview';scale=minimum;cx=420;cy=295}
+ }else{
+  if(scale===minimum&&f>1){cx=events[current][3];cy=events[current][4]}
+  mode='manual';scale=clamp(scale*f,minimum,Math.max(4,minimum*2))
+ }
+ view()
+}
+function expandMap(){
+ expanded=!expanded;
+ if(expanded)savedTop=window.scrollY;
+ document.body.classList.toggle('expanded',expanded);
+ full.setAttribute('aria-label',expanded?'Свернуть карту':'Развернуть карту');
+ full.setAttribute('aria-expanded',String(expanded));
+ $('fullIcon').setAttribute('d',expanded?'M4 9H9V4 M15 4V9H20 M4 15H9V20 M15 20V15H20':'M4 9V4H9 M15 4H20V9 M4 15V20H9 M15 20H20V15');
+ if(!expanded)window.scrollTo(0,savedTop);
+ mode='focus';measure()
+}
+let suppress=false,gesture=null,draw=0;
+function snapshot(){
+ if(!multi.size){gesture=null;return}
+ const [a,b]=[...multi.values()], r=surface.getBoundingClientRect();
+ const mx=(a[0]+(b||a)[0])/2-r.left-width/2,my=(a[1]+(b||a)[1])/2-r.top-height/2;
+ gesture={mx,my,cx,cy,scale,left:r.left,top:r.top,dist:b?Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1])):0}
+}
+surface.addEventListener('pointerdown',e=>{
+ if(e.button!==0||multi.size>=2)return;
+ suppress=multi.size>0;
+ multi.set(e.pointerId,[e.clientX,e.clientY]);
+ const target=e.target.closest('.spot')||surface;
+ if(target.setPointerCapture)try{target.setPointerCapture(e.pointerId)}catch{}
+ snapshot()
+});
+surface.addEventListener('pointermove',e=>{
+ if(!gesture||!multi.has(e.pointerId))return;
+ multi.set(e.pointerId,[e.clientX,e.clientY]);
+ const [a,b]=[...multi.values()],g=gesture;
+ const x=(a[0]+(b||a)[0])/2-g.left-width/2,y=(a[1]+(b||a)[1])/2-g.top-height/2;
+ if(!suppress&&!b&&Math.hypot(x-g.mx,y-g.my)<7)return;
+ suppress=true;mode='manual';
+ if(b)scale=clamp(g.scale*Math.hypot(a[0]-b[0],a[1]-b[1])/g.dist,minimum,Math.max(4,minimum*2));
+ cx=g.cx+g.mx/g.scale-x/scale;cy=g.cy+g.my/g.scale-y/scale;
+ if(!draw)draw=requestAnimationFrame(()=>{draw=0;view()})
+});
+function endGesture(e){if(multi.delete(e.pointerId))snapshot()}
+window.addEventListener('pointerup',endGesture);
+window.addEventListener('pointercancel',endGesture);
+window.addEventListener('blur',()=>{multi.clear();snapshot()});
+let swipe;
+$('story').addEventListener('touchstart',e=>{swipe=e.touches.length===1?e.touches[0]:null},{passive:true});
+$('story').addEventListener('touchend',e=>{
+ if(!swipe||!e.changedTouches.length)return;
+ let dx=e.changedTouches[0].clientX-swipe.clientX,dy=e.changedTouches[0].clientY-swipe.clientY;
+ if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))show(clamp(current-Math.sign(dx),0,9));
+ swipe=null;
+},{passive:true});
+$('story').addEventListener('touchcancel',()=>swipe=null);
+document.addEventListener('keydown',e=>{if(modal.open)return;if(e.key==='Escape'&&expanded)expandMap();if(e.key==='ArrowRight'&&current<9)show(current+1);if(e.key==='ArrowLeft'&&current>0)show(current-1)});
+build();
+selectEvent(0);
+if(window.ResizeObserver)new ResizeObserver(measure).observe(surface);
+window.addEventListener('resize',measure);
+measure();
+function pop(html){$('content').innerHTML=html;if(!modal.open)modal.showModal();modal.scrollTop=0;modal.querySelector('.close').focus({preventScroll:true})}
+function intro(){pop('<div class="tag">1700–1721</div><h2>Зачем России Балтика?</h2><p>Представь, что ты купец из Москвы. Товары можно отправить в Европу через Архангельск, но северный путь долог, а зимой Белое море замерзает. Ближе к европейским рынкам лежит Балтика.</p><h3>Кто сражался?</h3><p>Швеция Карла XII контролировала значительную часть балтийского побережья. Россия Петра I, Дания и Саксония объединились в Северный союз, чтобы ослабить власть Швеции. У каждой страны были свои территориальные цели.</p><h3>Что изменилось?</h3><p>Россия получила балтийские порты, создала сильный флот и стала империей. Швеция утратила господство на Балтике. Война обошлась населению в большие людские потери, рост налогов и тяжёлые рекрутские наборы.</p><button class="btn" onclick="modal.close();show(0)">Начать с Нарвы →</button>')}
+function sources(){pop('<h2>Как читать карту</h2><p>Скрещённые мечи обозначают битву, башня — крепость, якорь — морской бой, перо — мирный договор. Линия от метки к точке уточняет место события.</p><p>Береговая линия и положение меток упрощены. Цвета суши помогают различать регионы. Государственные границы не показаны. Финляндия входила в состав Швеции. Названия городов даны для ориентира на протяжении всей войны.</p><p>Пунктир указывает примерное направление движения войск в выбранном эпизоде. У Лесной это путь корпуса Левенгаупта, у Полтавы — армии Карла XII. Нажми на Нарву повторно, чтобы сравнить две осады.</p><p>Меняй масштаб двумя пальцами или кнопками «+» и «−». Перетаскивай карту одним пальцем. Для переключения событий выбери год, смахни карточку в сторону или нажми ← и →.</p><h3>Для чтения</h3><p><a href="https://history.ru/encyclopedia/severnaya-voyna" target="_blank" rel="noopener">История.РФ · Северная война</a></p><p><a href="https://www.prlib.ru/history/619494" target="_blank" rel="noopener">Президентская библиотека · Началась Северная война</a></p>')}
+const tasks=[
+['Зачем Петру I был нужен выход к Балтике?',['Чтобы открыть путь в Сибирь','Чтобы упростить торговлю с Европой','Чтобы контролировать Чёрное море'],1,'Балтийские порты сокращали морской путь к рынкам Европы.'],
+['Какой город сначала не удалось взять, но удалось захватить в 1704 году?',['Нарва','Рига','Ревель'],0,'Под Нарвой в 1700 году русская армия потерпела поражение. Через четыре года подготовка и артиллерия помогли взять крепость.'],
+['Почему Петербург основали именно в устье Невы?',['Рядом находилась Москва','Там сходились пути на Чёрное море','Оттуда можно было защищать выход в Финский залив'],2,'Нева соединяет Ладожское озеро с Финским заливом Балтийского моря.'],
+['Как победа у Лесной помогла Петру перед Полтавой?',['Шведы потеряли обоз с припасами','Швеция лишилась всего флота','Был заключён мир'],0,'Армия Карла XII осталась без значительной части ожидаемых запасов перед зимой.'],
+['Какое событие стало переломом в войне на суше?',['Основание Петербурга','Полтавская битва','Сражение у Гренгама'],1,'В 1709 году главные силы Карла XII были разгромлены, и союзники России вернулись в войну.'],
+['Ветер стих. Почему это помогло русским галерам у Гангута?',['Они были тяжелее','Они имели больше парусов','Они могли идти на вёслах'],2,'В штиль парусные корабли почти потеряли ход, а гребные суда продолжали двигаться.'],
+['Какой договор закрепил выход России к Балтике в 1721 году?',['Ништадтский мир','Столбовский мир','Прутский договор'],0,'По Ништадтскому миру Россия получила земли на берегах Балтики, включая Ригу и Ревель.']];
+let score,locked;
+function quiz(k){if(!k)score=0;locked=false;if(k===tasks.length)return pop('<div class="tag">Итог викторины</div><h2>'+score+' из '+k+'</h2><p>'+(score===k?'Отлично! Теперь попробуй объяснить, почему после Полтавы война длилась ещё 12 лет.':'Пройди по карте ещё раз. Обрати внимание на то, как каждое событие меняло ход войны.')+'</p><div class="row"><button class="btn" onclick="quiz(0)">Ещё раз</button><button onclick="modal.close()">К карте</button></div>');
+let [q,opts]=tasks[k];pop('<div class="tag">Вопрос '+(k+1)+' из '+tasks.length+'</div><h2>'+q+'</h2>'+opts.map((a,j)=>'<button class="answer" onclick="answer('+k+','+j+')">'+a+'</button>').join('')+'<div id="feedback" aria-live="polite"></div>')}
+function answer(k,j){if(locked)return;locked=true;let [,opts,r,why]=tasks[k],ok=j===r;if(ok)score++;document.querySelectorAll('.answer').forEach((b,n)=>{b.disabled=true;if(n===r)b.classList.add('right');else if(n===j)b.classList.add('wrong')});$('feedback').innerHTML='<b>'+(ok?'Верно!':'Правильный ответ — '+opts[r]+'.')+'</b><p>'+why+'</p><button class="btn" onclick="quiz('+(k+1)+')">'+(k===tasks.length-1?'Результат':'Дальше')+' →</button>';$('feedback').lastChild.focus()}
+show(0);
+</script></html>
